@@ -4,9 +4,13 @@
 
 <h2>Abhishek Kumar Singh</h2>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=900&color=06D6A0&center=true&vCenter=true&width=640&lines=Backend+Systems+%26+Applied+ML+Engineering;Autonomous+Pipelines+%26+Agent+Architectures;AI+Evaluation+Infrastructure+%26+RAG+Systems;Zero-Trust+IoT+%26+Hardware+Orchestration;Building+things+that+actually+work+in+production" alt="Typing SVG" /></a>
+<p><em>Applied AI Systems Engineering</em></p>
 
-<br/><br/>
+<p>
+Backend infrastructure · Autonomous execution pipelines · AI evaluation systems · Applied ML
+</p>
+
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhishek_Kumar_Singh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-kumar-singh-6a7b6a292)&nbsp;
 [![Live Platform](https://img.shields.io/badge/Live_Platform-letszero.in-06D6A0?style=flat-square)](https://www.letszero.in/)&nbsp;
@@ -20,7 +24,7 @@
 
 <div align="center">
 
-Backend systems and applied ML — building production infrastructure, autonomous agent pipelines, and AI evaluation systems. Interested in roles where the backend actually matters, and in AI/ML work that goes beyond the wrapper layer.
+Backend systems and applied ML. Building production infrastructure, autonomous agent pipelines, and AI evaluation systems. Interested in roles where the backend actually matters, and in AI/ML work that goes beyond the wrapper layer.
 
 </div>
 
@@ -49,33 +53,54 @@ Backend systems and applied ML — building production infrastructure, autonomou
 
 ## Engineering Domains
 
-<div align="center">
-
-```
-Backend Infrastructure              Autonomous Agent Systems
-  BullMQ · Redis · PostgreSQL         4-phase blueprint pipelines
-  AWS SES/SNS · Prisma ORM            Self-healing validation loops
-  Dual-storage architecture           Stateless shell orchestration
-  Credit governance systems           Bounded retry semantics
-
-Applied ML & Computer Vision        AI Evaluation & RAG Systems
-  CNN · ResNet50 · Transfer           3-layer hybrid RAG (pgvector + tsvector)
-  Medical imaging pipelines           LLM-as-a-Judge scoring
-  Domain-aware evaluation             Composite reliability metrics
-  False-negative aware methodology    Hidden clause detection (8 types)
-
-Zero-Trust IoT & Hardware           Multi-Agent Orchestration
-  HMAC-SHA256 signed commands         LangGraph agent coordination
-  ESP32 firmware + MQTT               Intent classification + routing
-  Safety Governor enforcement         Multi-mode conversational AI
-  Replay-attack prevention            Persistent session memory
-```
-
-</div>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <b>Backend Infrastructure</b><br/>
+      <sub>Node.js · FastAPI · Express · BullMQ · Redis · PostgreSQL · Prisma · Drizzle · AWS SES/SNS</sub>
+      <br/><br/>
+      Queue-based async execution · Idempotent event pipelines · Dual-storage architecture · Credit governance systems
+    </td>
+    <td width="50%" valign="top">
+      <b>Autonomous Agent Systems</b><br/>
+      <sub>LangChain · LangGraph · Claude Code · Multi-agent coordination · Blueprint-driven execution</sub>
+      <br/><br/>
+      Iterative validation recovery loops · Stateless shell orchestration · Bounded retry semantics · Artifact-contract pipelines
+    </td>
+  </tr>
+  <tr><td colspan="2"><br/></td></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>AI Evaluation & RAG Systems</b><br/>
+      <sub>pgvector · tsvector · RRF fusion · LLM-as-a-Judge · OpenAI · HuggingFace · Supabase</sub>
+      <br/><br/>
+      Hybrid retrieval architectures · Independent judge isolation · Composite reliability scoring · Hidden clause detection
+    </td>
+    <td width="50%" valign="top">
+      <b>Applied ML & Computer Vision</b><br/>
+      <sub>TensorFlow · Keras · ResNet50 · scikit-learn · OpenCV · Transfer Learning</sub>
+      <br/><br/>
+      Domain-aware evaluation methodology · False-negative sensitive scoring · Data-leakage prevention · Post-split normalization
+    </td>
+  </tr>
+  <tr><td colspan="2"><br/></td></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Frontend & Product</b><br/>
+      <sub>React 18 · Next.js 14 · Vite · Tailwind CSS · Framer Motion · Recharts</sub>
+      <br/><br/>
+      SSE real-time streaming UIs · Animated evaluation interfaces · Multi-page SPA architecture
+    </td>
+    <td width="50%" valign="top">
+      <b>Zero-Trust IoT & Hardware</b><br/>
+      <sub>ESP32 · MQTT · HMAC-SHA256 · C++ · Arduino · INA219 · Python</sub>
+      <br/><br/>
+      Cryptographically signed hardware commands · Safety Governor enforcement · Replay-attack prevention
+    </td>
+  </tr>
+</table>
 
 <br/>
-
----
 
 ## Tech Stack
 
@@ -147,27 +172,3 @@ Zero-Trust IoT & Hardware           Multi-Agent Orchestration
 
 <br/>
 
----
-
-## Currently Building
-
-```
-RepMail v2        →  Queue observability, open/click UI surfacing, admin campaign tooling
-CleverPick        →  Grad-CAM explainability layer, expanded model support
-PolicyLens        →  WhatsApp API channel, expanded insurer PDF coverage
-Exploring         →  Agentic AI workflows, distributed systems patterns
-```
-
-<br/>
-
----
-
-<div align="center">
-
-*Architecturally intentional. Not just functional.*
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=AKSINGH-0704&color=06D6A0&style=flat-square&label=Profile+Views)
-
-</div>
